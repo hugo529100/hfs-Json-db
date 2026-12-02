@@ -1,4 +1,4 @@
-exports.version = 1.3
+exports.version = 1.4
 exports.apiRequired = 8.85
 exports.hasConfig = true
 exports.description = "JSON DB (Multiple Databases, Auto Backup, Password Protection, Admin API Hints + Log Hints, POST body support, Batch write)"
@@ -8,6 +8,7 @@ exports.config = {
 
     dbList: {
         type: 'array',
+        defaultValue: [],
         label: 'Database List (Each represents a JSON file)',
         fields: {
             name: { label: 'DB Name (Unique)' },
